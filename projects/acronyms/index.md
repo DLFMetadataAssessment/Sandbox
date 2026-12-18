@@ -81,6 +81,7 @@ This is a non-exhaustive list of full names for acronyms and initialisms that st
 * **ReST** - Restructured Text [mark-up]
 * **SAA** - [Society of American Archivists](https://www2.archivists.org/)
 * **SKOS** - [[W3C] Simple Knowledge Organization System](https://www.w3.org/2004/02/skos/)
+* **SNAC** - [Social Networks and Archival Context](https://snaccooperative.org/)
 * **SPARC** - [Scholarly Publishing and Academic Resources Coalition](https://sparcopen.org/)
 * **TDR** - Trusted Digital Repository (ISO 16363)
 * **TGM** - [[Library of Congress] Thesaurus of Graphic Materials](https://id.loc.gov/vocabulary/graphicMaterials.html)
